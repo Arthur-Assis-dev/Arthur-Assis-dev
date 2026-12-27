@@ -1,16 +1,13 @@
-## Hi there 👋
+### Oi, eu sou o Arthur 👋
 
-<!--
-**Arthur-Assis-dev/Arthur-Assis-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudante de **Análise e Desenvolvimento de Sistemas (UNIP · 3º semestre)** e Técnico em Administração pela ETEC, morando em **São José dos Campos - SP**.
 
-Here are some ideas to get you started:
+Atualmente focado em conseguir minha primeira oportunidade de estágio em **TI (Suporte/Infraestrutura, Dados ou Sistemas)** e estudando na prática durante as férias:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 💻 **Base e projetos:** Python, SQL (SQLite / SQL Server), Excel, Git/GitHub, Linux básico e modelagem UML/MER (Astah)
+- 🛠️ **Hardware & Suporte:** Montagem e manutenção de PCs, troca de componentes e diagnóstico no Windows 10/11
+- 📌 **Principais repositórios:**
+  - [analise-candidatos-python](https://github.com/Arthur-Assis-dev/analise-candidatos-python) — módulo em Python com limpeza de dados, contagens no terminal e testes (`unittest`)
+  - [Pim-2-ADS (Rankcom)](https://github.com/Arthur-Assis-dev/Pim-2-ADS) — projeto acadêmico com diagramas UML/MER no Astah, C e SQLite
+
+📫 **Contato:** [LinkedIn](https://www.linkedin.com/in/arthur-da-silva-assis-1b7078312) · `arthurassis194@gmail.com`
