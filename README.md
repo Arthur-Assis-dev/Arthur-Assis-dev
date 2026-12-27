@@ -1,3 +1,4 @@
+[🇺🇸 Read in English](README.en.md)
 ### Oi, eu sou o Arthur 👋
 
 Estudante de **Análise e Desenvolvimento de Sistemas (UNIP · 3º semestre)** e Técnico em Administração pela ETEC, morando em **São José dos Campos - SP**.
